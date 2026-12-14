@@ -147,6 +147,76 @@ This is an example of a commercial-to-onboarding handoff for an additional digit
 - The actual signed agreement and addendum contents were not inspected.
 - No onboarding checklist, delivery ticket, campaign setup record, or launch confirmation was supplied.
 
+
+---
+
+## Source 6: Ticket #758125, Blackops Clearance - Ocean Spray (Social Media Ads)
+
+**Source type:** User-provided Zoho Desk ticket text  
+**Ticket identifier:** #758125  
+**Conversation count shown:** 1  
+**Time entries shown:** 4  
+**Message date:** 9 December 2026
+
+### Direct observations
+
+- Simplotel Payments shares a property link after stating Ocean Spray has been cleared by Blackops.
+- The service/package is Social Media Ads (Meta Ads).
+- Commercial terms are INR 10,000 plus GST per month.
+- The first month, 15 December 2026 to 15 January 2027, is complimentary; billing is stated to start from 15 January 2027.
+- Billing metadata includes service, ledger name, billing-at category, and customer ID.
+- Payment details show INR 10,000 required pre-GST, INR 10,000 received pre-GST, and zero pending pre-GST.
+- Finance comments state a fixed model and a 5% monthly-fee increase after every 12-month period.
+- The message identifies a Sales point of contact and provides a documents folder link.
+
+### Interpretation
+
+This is an internal clearance and billing setup record. Read alongside ticket #751725, it suggests a commercial-to-clearance-to-onboarding path, but the exact sequence and mandatory dependencies are not proven.
+
+### What this does not establish
+
+- What Blackops checks or approves.
+- Whether payment receipt is required before onboarding or campaign launch.
+- Who validates and activates billing.
+- Whether complimentary periods and annual fee increases are configured automatically.
+- Whether the onboarding or campaign setup has completed.
+
+### Evidence gaps
+
+- The linked documents folder was not inspected.
+- No Blackops checklist, approval record, Finance system record, or delivery/onboarding ticket was supplied.
+
+---
+
+## Source 7: Ocean Spray Zoho Desk search-results screenshot
+
+**Source type:** User-provided screenshot of Zoho Desk search results for "Ocean Spray"  
+**Search results count shown:** 329 total results. The visible sidebar shows 297 Closed, 26 No Action for Support, 4 Pending, and 1 Pending on Tech; these status counts appear to be facets and may not sum to the total because more statuses may be hidden.
+
+### Visible related tickets
+
+- #760754: "Ocean Spray, you received 11 conversions last week" (Google Ads), Closed.
+- #758798: "Ocean Spray | 2 new PPC landing pages for upload and QC", Closed.
+- #758569: "Ocean Spray: Location Widget Breaking", Pending on Tech.
+- #758125: "Blackops Clearance : Ocean Spray (Social Media Ads)", Pending.
+- #752634: "Fraud alert - website", Closed.
+- #751725: "Meta Ads Proposal - Ocean Spray", Waiting on Customer.
+- #751245: "Ocean Spray, you received 17 conversions last week" (Google Ads), No Action for Support.
+- #748385: "You're now the owner of 'Ocean Spray, Pondicherry - Advanced SEO, November 2026'", Closed.
+- #747868 and #741571: weekly Google Ads conversion notifications, No Action for Support.
+- #732555: proposal for a new brand website and booking engine, Closed.
+
+### Interpretation
+
+The search results show Ocean Spray has multiple concurrent or historical workstreams in Zoho Desk: paid campaign reporting, PPC landing pages, a technical website issue, Meta Ads commercial/clearance work, SEO reporting/ownership, and website-related support. This supports treating an account as a collection of related service and operational tickets rather than assuming one ticket represents the whole client lifecycle.
+
+### What this does not establish
+
+- Whether all visible tickets belong to the same property/entity or billing account.
+- Whether tickets are linked in Zoho through parent-child relationships or only share the search term.
+- Whether weekly conversion notifications are automated reports, manually created tickets, or another integration.
+- The detailed work or outcomes inside tickets whose full conversations were not supplied.
+
 ## Evidence handling rule
 
 When new screenshots, tickets, reports, or team explanations are shared, add a new source section here and update the workflow documents only where the evidence supports it. Keep conflicting examples visible until reconciled.
