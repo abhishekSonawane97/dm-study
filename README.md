@@ -62,4 +62,4 @@ Next, obtain the action tracker or linked execution tickets associated with a cl
 - 2026-12-14: Added service proposal, signed-agreement handoff, and onboarding acknowledgement evidence from ticket #751725.
 - 2026-12-14: Added Blackops clearance and billing setup evidence from ticket #758125, plus related Ocean Spray ticket references visible in a Zoho search screenshot.
 - 2026-12-14: Added PPC landing-page upload, QC, backend form integration, and campaign-owner testing handoff evidence from ticket #758798.
-- 2026-12-14: Added automated Google Ads weekly performance notification handling from ticket #760754.
+- 2026-12-14: Added automated Google Ads weekly performance notification handling from tickets #751245 and #760754, including an unresolved status-display discrepancy.
