@@ -112,3 +112,45 @@ This is a recurring internal operational workflow connecting DM service-scope da
 ## Evidence handling rule
 
 When new screenshots, tickets, reports, or team explanations are shared, add a new source section here and update the workflow documents only where the evidence supports it. Keep conflicting examples visible until reconciled.
+
+
+---
+
+## Source 4: Ticket #758493, Nature Trails Nov'26 Digital Reports
+
+**Source type:** User-provided Zoho Desk ticket text  
+**Ticket identifier:** #758493  
+**Subject:** Nature Trails Nov'26 Digital Reports  
+**Status shown:** Closed  
+**Conversation count shown:** 2  
+**Time entries shown:** 6  
+**Attachment label shown:** Zoho Survey Report (not accessible to the person sharing the ticket)
+
+### Direct observations
+
+- A client-side digital marketing leader shared a November performance assessment, separating positive indicators from areas requiring correction.
+- The email requested work across paid campaigns, Google Business Profile, technical SEO, organic SEO and AI SEO, Google Ads objectives, and booking-engine optimization.
+- Requests were directed to multiple stakeholders and functions, not only one DM owner.
+- The ticket view shows two conversations and six time entries.
+- An internal note says no action is required in this ticket at that point and that a colleague will check once back in office.
+- The ticket is marked Closed in the supplied view.
+
+### Interpretation
+
+This is an example of a client-led performance review and cross-functional action request. It may act as a consolidated review record while execution is tracked elsewhere, but that is not established by this ticket.
+
+### What this does not establish
+
+- Whether the requested actions were accepted, assigned, prioritized, or completed.
+- Whether action points were split into separate tickets/tasks or tracked outside Zoho Desk.
+- Who owns each action, its deadline, or its approval path.
+- Why the ticket was closed while the requested work may still need follow-up.
+- Whether the performance metrics are accurate, because the referenced attachment was not accessible or inspected.
+- Whether this is a standard monthly process or a one-off review.
+
+### Evidence gaps
+
+- The referenced Zoho Survey Report attachment was not accessible to the person sharing the ticket.
+- No action tracker, linked execution tickets, or status history was provided.
+- No evidence of action completion or client sign-off was included.
+
