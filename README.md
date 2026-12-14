@@ -19,7 +19,7 @@ This repository is an evolving study, not a finalized SOP or implementation spec
 
 ## Current study status
 
-Evidence now includes a Zoho Desk Kanban screenshot and four ticket examples: campaign/landing-page/issue work (#757254), PPC-to-Finance reconciliation (#633624), a client-led cross-functional performance review (#758493), and a Meta Ads proposal-to-onboarding handoff (#751725).
+Evidence now includes a Zoho Desk Kanban screenshot and four ticket examples: campaign/landing-page/issue work (#757254), PPC-to-Finance reconciliation (#633624), a client-led cross-functional performance review (#758493), a Meta Ads proposal-to-onboarding handoff (#751725), and Blackops clearance/payment/billing details (#758125). An Ocean Spray search screenshot also shows related SEO, PPC, landing-page, and website-support tickets.
 
 Initial workflow areas identified:
 
@@ -29,6 +29,7 @@ Initial workflow areas identified:
 4. PPC data collection and Finance reconciliation
 5. Client performance review and cross-functional action tracking
 6. Service proposal, agreement, and onboarding handoff
+7. Blackops clearance and billing activation
 
 These are working categories, not confirmed department boundaries.
 
@@ -42,6 +43,7 @@ These are working categories, not confirmed department boundaries.
 - [PPC data collection and Finance reconciliation](docs/workflows/ppc-data-finance-reconciliation.md)
 - [Client performance review and action tracking](docs/workflows/client-performance-review-and-action-tracking.md)
 - [Service proposal, agreement, and onboarding handoff](docs/workflows/service-proposal-agreement-and-onboarding.md)
+- [Blackops clearance and billing activation](docs/workflows/blackops-clearance-and-billing-activation.md)
 - [Ticket observations](observations/ticket-observations.md)
 
 ## Next evidence needed
@@ -54,3 +56,4 @@ Next, obtain the action tracker or linked execution tickets associated with a cl
 - 2026-12-14: Added PPC/Finance reconciliation evidence from ticket #633624.
 - 2026-12-14: Added client performance review and cross-functional action tracking evidence from ticket #758493. The referenced report attachment was not accessible.
 - 2026-12-14: Added service proposal, signed-agreement handoff, and onboarding acknowledgement evidence from ticket #751725.
+- 2026-12-14: Added Blackops clearance and billing setup evidence from ticket #758125, plus related Ocean Spray ticket references visible in a Zoho search screenshot.
