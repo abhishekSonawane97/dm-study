@@ -260,6 +260,40 @@ This is a defined handoff from the Digital Marketing campaign owner to Content O
 - No live test results or Google Ads destination-change confirmation were supplied.
 - No formal QC checklist or linked campaign ticket was provided.
 
+
+---
+
+## Source 9: Ticket #760754, Ocean Spray weekly Google Ads conversion notification
+
+**Source type:** User-provided Zoho Desk ticket text  
+**Ticket identifier:** #760754  
+**Sender shown:** Google Ads  
+**Conversation count shown:** 2  
+**Time entries shown:** 2  
+**Status shown:** Closed
+
+### Direct observations
+
+- The ticket contains a Google Ads weekly performance email.
+- The email includes account-level performance metrics, week-over-week comparisons, a top-campaign summary, keyword performance, and platform optimization suggestions.
+- An internal note from the Digital Marketing Manager says "no further action required".
+- The ticket is marked Closed.
+
+### Interpretation
+
+This is an example of a platform-generated performance notification entering Zoho Desk and receiving a no-action disposition.
+
+### What this does not establish
+
+- Whether Google Ads sends the email directly into Zoho or an intermediary creates the ticket.
+- Whether the notification is reviewed manually or processed automatically.
+- Whether this is a standard process for every managed account.
+- Whether platform suggestions are evaluated by the team or simply retained as informational content.
+
+### Evidence handling note
+
+Client-specific account identifiers and detailed performance values are not reproduced in this public repository.
+
 ## Evidence handling rule
 
 When new screenshots, tickets, reports, or team explanations are shared, add a new source section here and update the workflow documents only where the evidence supports it. Keep conflicting examples visible until reconciled.
