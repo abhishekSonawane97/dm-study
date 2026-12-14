@@ -106,6 +106,17 @@ Ticket **#758125**, "Blackops Clearance : Ocean Spray (Social Media Ads)", recor
 
 **To investigate:** Blackops criteria and approver, whether payment is a prerequisite for onboarding or launch, who activates billing, how complimentary periods and annual increases are tracked, and whether clearance triggers a delivery ticket. See [Blackops clearance and billing activation](workflows/blackops-clearance-and-billing-activation.md).
 
+
+### PPC landing-page upload, QC, and backend form integration
+
+Ticket **#758798**, "Ocean Spray | 2 new PPC landing pages for upload and QC", shows the Digital Marketing Manager supplying two campaign-specific HTML files with exact destination URLs and detailed implementation constraints. The pages were to remain standalone, preserve supplied code and GTM/GA4, stay out of navigation/footer/sitemap, and remain noindex. The existing organic page `/beach-resort-in-pondicherry.html` was explicitly protected from edits, deletion, redirects, or noindex changes. The requester stated that the Google Ads team would test conversion tracking on the live pages before switching ad destinations.
+
+Content Operations replied that QC was complete, forms were integrated with the backend, live links were shared, and the pages were not added to the sitemap.
+
+**Interpretation:** The observed handoff is DM/campaign owner → Content Operations for standalone page QC/upload/backend form integration → live URLs returned to DM → DM live conversion testing → Google Ads destination update. The final testing and ad switch are intended next steps, not confirmed completed in this ticket.
+
+**To investigate:** QC checklist, canonical/noindex verification, backend form delivery checks, who performs conversion testing, where test evidence is recorded, and whether the ad URL change is tracked separately. See [PPC landing-page upload, QC, and form integration](workflows/ppc-landing-page-upload-qc-and-form-integration.md).
+
 ## 5. Important open questions
 
 - What are the actual DM services and service/package variants delivered to customers?
