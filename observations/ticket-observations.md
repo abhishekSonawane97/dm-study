@@ -294,6 +294,41 @@ This is an example of a platform-generated performance notification entering Zoh
 
 Client-specific account identifiers and detailed performance values are not reproduced in this public repository.
 
+
+---
+
+## Source 10: Ticket #751245, Ocean Spray weekly Google Ads conversion notification
+
+**Source type:** User-provided Zoho Desk ticket text  
+**Ticket identifier:** #751245  
+**Sender shown:** Google Ads  
+**Conversation count shown:** 1  
+**Status shown in ticket detail:** Closed
+
+### Direct observations
+
+- The ticket contains a Google Ads weekly performance email for the 21-27 November reporting week.
+- The email includes account-level metrics, week-over-week comparisons, a top-campaign summary, keyword performance, and Google-generated optimization suggestions.
+- The supplied conversation contains only the Google Ads email; no internal review note or explicit no-action decision is shown.
+- The detailed ticket header displays Closed.
+
+### Comparison and discrepancy
+
+- Ticket #760754 is another Ocean Spray weekly Google Ads performance email, for 5-11 December. It includes an internal note saying "no further action required".
+- The earlier Zoho search-results screenshot displayed #751245 as "No Action for Support", while the detailed ticket header supplied later displays "Closed".
+- These status labels are recorded as shown and are not assumed to be equivalent.
+
+### Interpretation
+
+Together, #751245 and #760754 establish that weekly Google Ads performance notifications recur for Ocean Spray. They do not establish that every notification is manually reviewed or that the same handling rule applies universally.
+
+### What this does not establish
+
+- Whether the email-to-ticket path is direct or uses an intermediary.
+- Whether the absence of a note means no review occurred.
+- Whether the two status labels represent different lifecycle states or different views.
+- Whether platform recommendations are evaluated by the DM team.
+
 ## Evidence handling rule
 
 When new screenshots, tickets, reports, or team explanations are shared, add a new source section here and update the workflow documents only where the evidence supports it. Keep conflicting examples visible until reconciled.
