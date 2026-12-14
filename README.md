@@ -19,13 +19,15 @@ This repository is an evolving study, not a finalized SOP or implementation spec
 
 ## Current study status
 
-The initial evidence is a Zoho Desk Kanban screenshot and one ticket conversation: **Ramada Addis Ababa, Google Ads: Changes Made After Friday's Review and Next Steps** (ticket #757254).
+Evidence now includes a Zoho Desk Kanban screenshot and four ticket examples: campaign/landing-page/issue work (#757254), PPC-to-Finance reconciliation (#633624), and a client-led cross-functional performance review (#758493).
 
 Initial workflow areas identified:
 
 1. Campaign management
 2. Landing-page management
 3. Issue investigation and escalation
+4. PPC data collection and Finance reconciliation
+5. Client performance review and cross-functional action tracking
 
 These are working categories, not confirmed department boundaries.
 
@@ -36,12 +38,16 @@ These are working categories, not confirmed department boundaries.
 - [Campaign management](docs/workflows/campaign-management.md)
 - [Landing-page management](docs/workflows/landing-page-management.md)
 - [Issue management](docs/workflows/issue-management.md)
+- [PPC data collection and Finance reconciliation](docs/workflows/ppc-data-finance-reconciliation.md)
+- [Client performance review and action tracking](docs/workflows/client-performance-review-and-action-tracking.md)
 - [Ticket observations](observations/ticket-observations.md)
 
 ## Next evidence needed
 
-A completed monthly SEO/PPC reporting ticket, including its conversation and status history, will help establish the recurring reporting workflow.
+Next, obtain the action tracker or linked execution tickets associated with a client performance review. If unavailable, a completed monthly SEO/PPC reporting ticket would help establish the reporting workflow.
 
 ## Change log
 
 - 2026-12-14: Initial study repository created from the first Zoho Desk screenshot and Ramada Addis Ababa ticket review.
+- 2026-12-14: Added PPC/Finance reconciliation evidence from ticket #633624.
+- 2026-12-14: Added client performance review and cross-functional action tracking evidence from ticket #758493. The referenced report attachment was not accessible.
