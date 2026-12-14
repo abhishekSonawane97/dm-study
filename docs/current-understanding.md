@@ -88,6 +88,15 @@ The supplied ticket shows two conversations, six time entries, and Closed status
 
 **To investigate:** whether action points become separate tickets/tasks, who assigns owners and deadlines, how cross-functional follow-up works, and what closure means when action items may continue elsewhere. See [Client performance review and action tracking](workflows/client-performance-review-and-action-tracking.md).
 
+
+### Service proposal, agreement, and onboarding handoff
+
+Ticket **#751725**, "Meta Ads Proposal - Ocean Spray", shows Customer Success sharing a Meta Ads proposal with a monthly Simplotel fee of INR 10,000 and creative specifications, then sending an agreement. The customer returned a signed copy; the ticket was reassigned internally to another Customer Success Manager, who acknowledged receipt and said onboarding would proceed.
+
+**Interpretation:** This is a commercial-to-onboarding handoff for an additional service: proposal → agreement → signed agreement → internal ownership transfer → onboarding acknowledgement.
+
+**To investigate:** what triggers proposals, internal pricing approval, signed-agreement validation, the onboarding checklist and delivery owner, service/billing start dates, and whether onboarding is tracked in this ticket or a separate work item. The supplied conversation does not show onboarding execution or campaign launch. See [Service proposal, agreement, and onboarding handoff](workflows/service-proposal-agreement-and-onboarding.md).
+
 ## 5. Important open questions
 
 - What are the actual DM services and service/package variants delivered to customers?
