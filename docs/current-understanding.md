@@ -127,6 +127,16 @@ Ticket **#760754**, "Ocean Spray, you received 11 conversions last week", contai
 
 A second Ocean Spray example, ticket **#751245**, contains the same type of Google Ads weekly performance email, this time for the 21-27 November reporting week. It shows one conversation and Closed status, but no internal no-action note in the supplied conversation. The earlier search-results screenshot displayed this ticket as "No Action for Support", whereas the detailed ticket header displays "Closed". This status-display discrepancy remains unresolved. Together, #751245 and #760754 establish repeated weekly notification emails, but not a universal review or closure procedure.
 
+
+
+### PPC report preparation and quality assurance
+
+The supplied Nature Trails reporting thread contains a client review of a multi-property weekly PPC dashboard. The client flagged reporting-period labelling, aggregation/scope errors, repeated CTR values, conversion mismatches, possible booking duplication requiring PMS validation, tracking anomalies, and unexplained campaign changes. The client requested a corrected dashboard, supporting search-term and auction-insight reports, and a restructure plan. Rachit acknowledged that details and updates would be shared by the following day; the supplied thread does not show the completed response.
+
+**Automation hypothesis:** a reusable pre-delivery validation engine could check date labels, recalculate totals and derived metrics, detect repeated/stale values, flag contradictory conversion/value combinations, and compare bookings with PMS data where feasible. It should produce exceptions for human review, not silently modify reports or campaigns.
+
+**Evidence boundary:** this is one client-reported case. The report extract supports inspection of weekly metric structure and contains a wrong latest-period label, but does not establish the report-production method, root cause of each defect, whether QA controls already exist, or how frequently these errors occur. See [PPC report preparation and quality assurance](workflows/ppc-report-preparation-and-quality-assurance.md).
+
 ## 5. Important open questions
 
 - What are the actual DM services and service/package variants delivered to customers?
