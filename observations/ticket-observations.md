@@ -217,6 +217,49 @@ The search results show Ocean Spray has multiple concurrent or historical workst
 - Whether weekly conversion notifications are automated reports, manually created tickets, or another integration.
 - The detailed work or outcomes inside tickets whose full conversations were not supplied.
 
+
+---
+
+## Source 8: Ticket #758798, Ocean Spray | 2 new PPC landing pages for upload and QC
+
+**Source type:** User-provided Zoho Desk ticket text  
+**Ticket identifier:** #758798  
+**Conversation count shown:** 2  
+**Time entries shown:** 4  
+**Status shown:** Closed
+
+### Direct observations
+
+- The Digital Marketing Manager supplied two HTML files for Google Ads campaigns and requested same-day QC and upload.
+- `resort-in-pondicherry.html` was requested at `/resort-in-pondicherry.html` for non-brand ads.
+- `ocean-spray-book-direct.html` was requested at `/ocean-spray-book-direct.html` for brand ads.
+- Each page was to be uploaded standalone with its own header, footer, and styling, not inside the regular site template.
+- The requester prohibited code edits because booking buttons, phone links, WhatsApp links, and forms were connected to Google Ads conversion tracking.
+- Supplied GTM and GA4 code was to remain.
+- Pages were to be excluded from site navigation, footer links, and sitemap, and remain noindex.
+- The requester required canonical tags to match the requested URLs, or a replacement URL to be confirmed before upload.
+- The existing `/beach-resort-in-pondicherry.html` page was explicitly not to be changed, deleted, redirected, or set to noindex.
+- The requester said Google Ads destinations would be changed only after the live pages were tested for conversion tracking.
+- Content Operations replied that QC was complete, forms were integrated with the backend, live links were shared, and the pages were not added to the sitemap.
+
+### Interpretation
+
+This is a defined handoff from the Digital Marketing campaign owner to Content Operations for landing-page QC, standalone upload, and backend form integration, followed by a return handoff for live conversion testing and ad URL changes.
+
+### What this does not establish
+
+- Whether the supplied HTML was changed or preserved byte-for-byte.
+- Whether canonical and noindex settings were independently verified.
+- Whether backend form submissions were tested end-to-end.
+- Whether live Google Ads conversion events were successfully tested.
+- Whether the ad destination URLs were subsequently changed.
+
+### Evidence gaps
+
+- The two attached HTML files were not inspected.
+- No live test results or Google Ads destination-change confirmation were supplied.
+- No formal QC checklist or linked campaign ticket was provided.
+
 ## Evidence handling rule
 
 When new screenshots, tickets, reports, or team explanations are shared, add a new source section here and update the workflow documents only where the evidence supports it. Keep conflicting examples visible until reconciled.
