@@ -117,6 +117,13 @@ Content Operations replied that QC was complete, forms were integrated with the 
 
 **To investigate:** QC checklist, canonical/noindex verification, backend form delivery checks, who performs conversion testing, where test evidence is recorded, and whether the ad URL change is tracked separately. See [PPC landing-page upload, QC, and form integration](workflows/ppc-landing-page-upload-qc-and-form-integration.md).
 
+
+### Automated Google Ads performance notifications
+
+Ticket **#760754**, "Ocean Spray, you received 11 conversions last week", contains a weekly Google Ads performance email with account/campaign metrics, comparisons, keyword performance, and platform optimization suggestions. An internal note from the Digital Marketing Manager says "no further action required", and the ticket is Closed.
+
+**Interpretation:** This is an example of a platform-generated performance notification entering Zoho Desk and receiving a no-action disposition. The upstream email-to-ticket mechanism and whether review is manual or automated are unknown. See [Automated Google Ads performance notifications](workflows/automated-google-ads-performance-notifications.md).
+
 ## 5. Important open questions
 
 - What are the actual DM services and service/package variants delivered to customers?
