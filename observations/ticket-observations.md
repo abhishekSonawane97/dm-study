@@ -109,6 +109,44 @@ This is a recurring internal operational workflow connecting DM service-scope da
 - The export does not provide a formal process document or field-level data dictionary.
 - The exact approval/sign-off condition for Finance reconciliation is not established.
 
+
+---
+
+## Source 5: Ticket #751725, Meta Ads Proposal - Ocean Spray
+
+**Source type:** User-provided Zoho Desk ticket text  
+**Ticket identifier:** #751725  
+**Subject:** Meta Ads Proposal - Ocean Spray  
+**Conversation count shown:** 5  
+**Time entries shown:** 22  
+**Date range in supplied conversation:** 30 November-9 December 2026
+
+### Direct observations
+
+- Customer Success shared a Meta Ads proposal with a Simplotel fee of INR 10,000 per month.
+- The proposal included required/recommended video and image creative formats and asked the customer to confirm whether to proceed.
+- Customer Success later sent an agreement.
+- The customer returned a signed copy.
+- An internal assignee moved the ticket to another Customer Success Manager.
+- Customer Success acknowledged receipt of the signed agreement and said onboarding would proceed.
+
+### Interpretation
+
+This is an example of a commercial-to-onboarding handoff for an additional digital marketing service.
+
+### What this does not establish
+
+- Whether a separate written acceptance preceded the agreement.
+- Whether pricing received internal approval before being shared.
+- What onboarding includes, who executes it, or how it is tracked.
+- Whether campaign setup or launch has started or completed.
+- Whether the original ticket stays open until onboarding is complete.
+
+### Evidence gaps
+
+- The actual signed agreement and addendum contents were not inspected.
+- No onboarding checklist, delivery ticket, campaign setup record, or launch confirmation was supplied.
+
 ## Evidence handling rule
 
 When new screenshots, tickets, reports, or team explanations are shared, add a new source section here and update the workflow documents only where the evidence supports it. Keep conflicting examples visible until reconciled.
