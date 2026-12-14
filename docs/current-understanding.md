@@ -77,6 +77,17 @@ Ticket **#633624**, "Required PPC Data FY 2026-27", shows a recurring monthly pr
 
 **Status:** Repeated monthly pattern observed in one ticket. Exact sheet fields, source data, due dates, backup ownership, and reconciliation exception rules remain unknown. See [PPC data collection and Finance reconciliation](workflows/ppc-data-finance-reconciliation.md).
 
+
+### Client performance review and cross-functional action tracking
+
+Ticket **#758493**, "Nature Trails Nov'26 Digital Reports", shows a client sharing a monthly performance assessment and requesting action across paid campaigns, Google Business Profile, technical SEO, organic/AI SEO, Google Ads objectives, and booking-engine conversion. Requests are directed to multiple stakeholders and functions.
+
+The supplied ticket shows two conversations, six time entries, and Closed status. An internal note says no action is required in this ticket at that point and that a colleague will check after returning to the office.
+
+**Interpretation:** This appears to be a client-led performance review that consolidates cross-functional action requests. Actual execution may be tracked elsewhere, but the ticket does not prove that. The referenced Zoho Survey Report attachment was not accessible, so the metrics in the email are client-reported and have not been independently verified.
+
+**To investigate:** whether action points become separate tickets/tasks, who assigns owners and deadlines, how cross-functional follow-up works, and what closure means when action items may continue elsewhere. See [Client performance review and action tracking](workflows/client-performance-review-and-action-tracking.md).
+
 ## 5. Important open questions
 
 - What are the actual DM services and service/package variants delivered to customers?
