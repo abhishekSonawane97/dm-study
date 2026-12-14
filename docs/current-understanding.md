@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-14
 
-This document captures the working picture from the first Zoho Desk DM Tickets screenshot and ticket #757254. It must be updated as more evidence arrives.
+This document captures the working picture from the Zoho Desk DM Tickets screenshot and tickets #757254 and #633624. It must be updated as more evidence arrives.
 
 ## 1. Zoho Desk appears to be a customer communication and work-coordination surface
 
@@ -71,6 +71,12 @@ Issue noticed → investigate → identify cause → make or recommend change �
 
 **Status:** Observed in this ticket; normal escalation path, severity levels, ownership, and closure criteria need validation.
 
+### PPC data collection and Finance reconciliation
+
+Ticket **#633624**, "Required PPC Data FY 2026-27", shows a recurring monthly process: Finance requests an update to a shared PPC sheet; the DM Manager updates it and confirms completion; Finance cross-checks the entries against its books and adds invoice details. The thread also includes clarification of service scope, including Social Media Ads, Google Ads and Meta Ads coverage, and annual incremental fees.
+
+**Status:** Repeated monthly pattern observed in one ticket. Exact sheet fields, source data, due dates, backup ownership, and reconciliation exception rules remain unknown. See [PPC data collection and Finance reconciliation](workflows/ppc-data-finance-reconciliation.md).
+
 ## 5. Important open questions
 
 - What are the actual DM services and service/package variants delivered to customers?
@@ -82,7 +88,7 @@ Issue noticed → investigate → identify cause → make or recommend change �
 - What is the expected ticket closure condition?
 - How are deadlines, overdue work, and escalations handled?
 - Which other tools are used alongside Zoho Desk?
-- How are campaign outcomes and customer reports connected to ticket work?
+- How are campaign outcomes and customer reports connected to ticket work?\n- How is the monthly PPC service/property register maintained for Finance?\n- What source data and checks are required to reconcile managed services with invoices?\n- Who is the backup owner for recurring DM operational tasks when the usual owner is unavailable?
 
 ## 6. Next evidence request
 
