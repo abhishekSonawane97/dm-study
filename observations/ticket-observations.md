@@ -374,3 +374,41 @@ This is an example of a client-led performance review and cross-functional actio
 - No action tracker, linked execution tickets, or status history was provided.
 - No evidence of action completion or client sign-off was included.
 
+
+
+---
+
+## Source 11: Nature Trails PPC dashboard review and correction request
+
+**Source type:** User-provided client email thread and dashboard extract  
+**Reporting period shown:** Weekly periods from 25 September to 10 December 2026  
+**Client contact role:** Vice President, Digital Marketing  
+**Simplotel response shown:** Digital Marketing Manager acknowledged the request and said details and updates would be shared by the following day.
+
+### Direct observations
+
+- The client reviewed a PPC dashboard covering three properties and separated Brand and Non Brand campaign performance.
+- The client identified a wrong latest-week date label, overall figures that did not match campaign rows, Brand-only CPB/ROAS figures presented as overall figures, CTR values allegedly copied from a prior week, and booking/conversion mismatches.
+- The client asked for some booking values to be validated against the PMS for possible double-counting.
+- The client highlighted Book Now tracking stopping for certain properties and calls appearing around the same time.
+- The client asked for an explanation of an unexplained CPC and Book Now click change.
+- Requested deliverables included a corrected dashboard, an explanation of the change, an eight-week search-term report, brand auction insights, and a 30-day non-brand restructure plan.
+- The client also requested campaign/budget adjustments, tracking corrections, PMS reconciliation before weekly report sharing, and written sign-off before specified changes.
+- Rachit replied that the requested details and updates would be shared by the following day. No completed correction or follow-up is included in the supplied thread.
+
+### What this supports
+
+This case demonstrates a client-facing PPC reporting correction cycle involving data consistency, metric aggregation, stale values, conversion reconciliation, tracking diagnostics, PMS validation, and campaign-governance questions. It identifies concrete validation rules that could be tested in a reusable pre-delivery report QA system.
+
+### What this does not establish
+
+- How the report is generated or whether its preparation is manual.
+- Whether the errors came from source data, formulas, manual edits, tracking, or presentation.
+- Whether the team already has report QA checks or a second-person review.
+- Whether PMS reconciliation is already a standard part of weekly reporting.
+- Whether the requested corrections and campaign changes were completed.
+- How often similar defects occur across other clients.
+
+### Evidence boundary
+
+The dashboard extract visibly includes weekly reporting columns and campaign/device-level metrics such as spend, clicks, impressions, CTR, CPC, calls, Book Now buttons, booking amount, bookings, CPB, ROAS, and total conversions. The client’s claims about underlying booking duplication and tracking causes are requests for investigation, not independently proven facts. Treat the proposed validation engine as an automation hypothesis until the report-preparation process and existing controls are examined.
