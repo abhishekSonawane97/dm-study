@@ -19,7 +19,7 @@ This repository is an evolving study, not a finalized SOP or implementation spec
 
 ## Current study status
 
-Evidence now includes a Zoho Desk Kanban screenshot and four ticket examples: campaign/landing-page/issue work (#757254), PPC-to-Finance reconciliation (#633624), a client-led cross-functional performance review (#758493), a Meta Ads proposal-to-onboarding handoff (#751725), and Blackops clearance/payment/billing details (#758125). An Ocean Spray search screenshot also shows related SEO, PPC, landing-page, and website-support tickets.
+Evidence now includes a Zoho Desk Kanban screenshot and multiple ticket examples: campaign/landing-page/issue work (#757254), PPC-to-Finance reconciliation (#633624), a client-led cross-functional performance review (#758493), a Meta Ads proposal-to-onboarding handoff (#751725), and Blackops clearance/payment/billing details (#758125). An Ocean Spray search screenshot also shows related SEO, PPC, landing-page, and website-support tickets.
 
 Initial workflow areas identified:
 
@@ -32,6 +32,7 @@ Initial workflow areas identified:
 7. Blackops clearance and billing activation
 8. PPC landing-page upload, QC, and form integration
 9. Automated Google Ads performance notifications
+10. PPC report preparation and quality assurance
 
 These are working categories, not confirmed department boundaries.
 
@@ -48,6 +49,7 @@ These are working categories, not confirmed department boundaries.
 - [Blackops clearance and billing activation](docs/workflows/blackops-clearance-and-billing-activation.md)
 - [PPC landing-page upload, QC, and form integration](docs/workflows/ppc-landing-page-upload-qc-and-form-integration.md)
 - [Automated Google Ads performance notifications](docs/workflows/automated-google-ads-performance-notifications.md)
+- [PPC report preparation and quality assurance](docs/workflows/ppc-report-preparation-and-quality-assurance.md)
 - [Ticket observations](observations/ticket-observations.md)
 
 ## Next evidence needed
@@ -63,3 +65,4 @@ Next, obtain the action tracker or linked execution tickets associated with a cl
 - 2026-12-14: Added Blackops clearance and billing setup evidence from ticket #758125, plus related Ocean Spray ticket references visible in a Zoho search screenshot.
 - 2026-12-14: Added PPC landing-page upload, QC, backend form integration, and campaign-owner testing handoff evidence from ticket #758798.
 - 2026-12-14: Added automated Google Ads weekly performance notification handling from tickets #751245 and #760754, including an unresolved status-display discrepancy.
+- 2026-12-14: Added Nature Trails PPC dashboard review evidence and a proposed pre-delivery report validation workflow. Report-generation steps and existing QA controls remain unverified.
