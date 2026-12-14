@@ -124,6 +124,9 @@ Ticket **#760754**, "Ocean Spray, you received 11 conversions last week", contai
 
 **Interpretation:** This is an example of a platform-generated performance notification entering Zoho Desk and receiving a no-action disposition. The upstream email-to-ticket mechanism and whether review is manual or automated are unknown. See [Automated Google Ads performance notifications](workflows/automated-google-ads-performance-notifications.md).
 
+
+A second Ocean Spray example, ticket **#751245**, contains the same type of Google Ads weekly performance email, this time for the 21-27 November reporting week. It shows one conversation and Closed status, but no internal no-action note in the supplied conversation. The earlier search-results screenshot displayed this ticket as "No Action for Support", whereas the detailed ticket header displays "Closed". This status-display discrepancy remains unresolved. Together, #751245 and #760754 establish repeated weekly notification emails, but not a universal review or closure procedure.
+
 ## 5. Important open questions
 
 - What are the actual DM services and service/package variants delivered to customers?
