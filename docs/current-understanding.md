@@ -1,0 +1,89 @@
+# Current understanding
+
+Last updated: 2026-12-14
+
+This document captures the working picture from the first Zoho Desk DM Tickets screenshot and ticket #757254. It must be updated as more evidence arrives.
+
+## 1. Zoho Desk appears to be a customer communication and work-coordination surface
+
+### Observed in the screenshot
+
+The selected Kanban view is named **DM Tickets**. The screenshot showed four columns and these counts at the time it was captured:
+
+| Column | Visible count |
+|---|---:|
+| Open | 3 |
+| Pending | 23 |
+| Waiting on Customer | 11 |
+| Other Status | 3 |
+| **Total visible** | **40** |
+
+Ticket cards visibly include subjects, ticket identifiers, customer/account context, assignee initials, status, due/late timing, and reply/activity counts.
+
+Visible ticket subjects indicate a mix of work, including SEO/PPC reports and plans, Google Ads changes and campaign launch follow-ups, an SEO pause request, a Meta Ads proposal, and SEO synopsis/list items.
+
+### Interpretation
+
+The board appears to coordinate more than reactive support. It includes recurring deliverables, campaign execution/change work, proposals, and customer requests.
+
+### To investigate
+
+- Exact meaning of each status in the team's process.
+- Whether Pending means internal work, awaiting a third party, or something else.
+- Whether the Kanban view includes all DM work or only a particular subset.
+- Which ticket fields are mandatory and how account/property links are maintained.
+- Whether recurring work is created manually or generated from schedules.
+- How assignments and internal handoffs are represented.
+
+## 2. Three workflow areas are visible in the first detailed ticket
+
+Ticket **#757254**, concerning Ramada Addis Ababa Google Ads changes and next steps, contains evidence of:
+
+1. Campaign management: campaign reviews, keyword bids, budgets, keywords, ad copy, sitelinks, callouts, and campaign-to-landing-page mapping.
+2. Landing-page management: page creation, content review, approval, publishing, and conversion tracking tests.
+3. Issue investigation and escalation: investigation of a booking-flow problem, identification of an external reservation-system cause, a website-side adjustment, and a direction to notify the hotel.
+
+These are workflow categories only. It is not yet known whether they have formal separate owners, ticket types, or SOPs.
+
+## 3. Approval evidence
+
+In the ticket, an internal stakeholder asked that all landing-page changes be reviewed by named internal reviewers before processing. The execution owner acknowledged the instruction and said future changes would follow it.
+
+This establishes an approval requirement for the landing-page changes in this case. It does not establish that the same rule applies to every hotel, every page, or every DM activity.
+
+## 4. Working workflow sketches
+
+### Campaign management
+
+Friday review → campaign adjustments → report changes and next steps → later performance review.
+
+**Status:** Partly observed; trigger, review cadence, decision authority, and standard approval rules need more examples.
+
+### Landing-page management
+
+Page creation → content-team QC/CMS upload → internal review → corrections → publish → form and conversion tracking tests → confirmation.
+
+**Status:** Observed in this ticket; exact team swimlanes, CMS ownership, and approval mechanics need validation.
+
+### Issue management
+
+Issue noticed → investigate → identify cause → make or recommend change → internal direction → customer communication / provider coordination.
+
+**Status:** Observed in this ticket; normal escalation path, severity levels, ownership, and closure criteria need validation.
+
+## 5. Important open questions
+
+- What are the actual DM services and service/package variants delivered to customers?
+- What triggers each workflow: customer request, internal review, recurring schedule, alert, or another source?
+- Who owns client communication versus specialist execution?
+- Which steps require review or customer approval?
+- How are deliverables reviewed, sent, and recorded?
+- How do tickets move between Open, Pending, Waiting on Customer, and closed/resolved states?
+- What is the expected ticket closure condition?
+- How are deadlines, overdue work, and escalations handled?
+- Which other tools are used alongside Zoho Desk?
+- How are campaign outcomes and customer reports connected to ticket work?
+
+## 6. Next evidence request
+
+Obtain one ordinary monthly SEO/PPC reporting ticket, ideally with the initial request or schedule, report preparation, internal review, customer update, customer response, and status history.
