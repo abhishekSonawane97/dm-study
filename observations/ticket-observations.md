@@ -67,6 +67,48 @@ This ticket contains several types of work in one conversation: campaign optimiz
 
 ---
 
+
+---
+
+## Source 3: Ticket #633624, Required PPC Data FY 2026-27
+
+**Source type:** User-provided exported Zoho Desk ticket conversation  
+**Ticket identifier:** #633624  
+**Ticket subject:** Required PPC Data FY 2026-27  
+**Conversation count shown:** 50  
+**Time entries shown:** 77  
+**Status shown in export:** Closed  
+**Date range visible in the conversation:** April-December 2026
+
+### Direct observations
+
+- Finance repeatedly requests a monthly update to a shared PPC spreadsheet.
+- The DM side sometimes asks for additional time to provide exact data.
+- Messages indicate that the recurring DM owner handles the sheet update; colleagues communicate when that person is on leave.
+- The Digital Marketing Manager confirms when a month's sheet has been updated.
+- Finance cross-verifies the sheet against its books and adds invoice details for properties and their respective service periods/billing cycles.
+- The thread includes a request to add Social Media Ads to the list.
+- A property is explicitly described as having both Google Ads and Meta Ads managed, with that scope noted in the sheet.
+- Finance and DM discuss annual incremental fees and an incremental clause requiring an invoice correction.
+
+### Interpretation
+
+This is a recurring internal operational workflow connecting DM service-scope data with Finance's invoice reconciliation. It is separate from campaign execution and from customer-facing campaign performance reporting.
+
+### What this does not establish
+
+- It does not show the actual spreadsheet columns or formulas.
+- It does not establish the upstream source of the service/property data.
+- It does not define the monthly deadline or SLA.
+- It does not establish the formal backup-owner arrangement.
+- It does not prove the same process is used for every service category or billing cycle.
+
+### Evidence gaps
+
+- The linked spreadsheet was referenced in the ticket but its contents were not inspected.
+- The export does not provide a formal process document or field-level data dictionary.
+- The exact approval/sign-off condition for Finance reconciliation is not established.
+
 ## Evidence handling rule
 
 When new screenshots, tickets, reports, or team explanations are shared, add a new source section here and update the workflow documents only where the evidence supports it. Keep conflicting examples visible until reconciled.
