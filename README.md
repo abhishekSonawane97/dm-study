@@ -31,6 +31,7 @@ Initial workflow areas identified:
 6. Service proposal, agreement, and onboarding handoff
 7. Blackops clearance and billing activation
 8. PPC landing-page upload, QC, and form integration
+9. Automated Google Ads performance notifications
 
 These are working categories, not confirmed department boundaries.
 
@@ -46,6 +47,7 @@ These are working categories, not confirmed department boundaries.
 - [Service proposal, agreement, and onboarding handoff](docs/workflows/service-proposal-agreement-and-onboarding.md)
 - [Blackops clearance and billing activation](docs/workflows/blackops-clearance-and-billing-activation.md)
 - [PPC landing-page upload, QC, and form integration](docs/workflows/ppc-landing-page-upload-qc-and-form-integration.md)
+- [Automated Google Ads performance notifications](docs/workflows/automated-google-ads-performance-notifications.md)
 - [Ticket observations](observations/ticket-observations.md)
 
 ## Next evidence needed
@@ -60,3 +62,4 @@ Next, obtain the action tracker or linked execution tickets associated with a cl
 - 2026-12-14: Added service proposal, signed-agreement handoff, and onboarding acknowledgement evidence from ticket #751725.
 - 2026-12-14: Added Blackops clearance and billing setup evidence from ticket #758125, plus related Ocean Spray ticket references visible in a Zoho search screenshot.
 - 2026-12-14: Added PPC landing-page upload, QC, backend form integration, and campaign-owner testing handoff evidence from ticket #758798.
+- 2026-12-14: Added automated Google Ads weekly performance notification handling from ticket #760754.
