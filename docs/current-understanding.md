@@ -97,6 +97,15 @@ Ticket **#751725**, "Meta Ads Proposal - Ocean Spray", shows Customer Success sh
 
 **To investigate:** what triggers proposals, internal pricing approval, signed-agreement validation, the onboarding checklist and delivery owner, service/billing start dates, and whether onboarding is tracked in this ticket or a separate work item. The supplied conversation does not show onboarding execution or campaign launch. See [Service proposal, agreement, and onboarding handoff](workflows/service-proposal-agreement-and-onboarding.md).
 
+
+### Blackops clearance and billing activation
+
+Ticket **#758125**, "Blackops Clearance : Ocean Spray (Social Media Ads)", records that Ocean Spray was cleared by Blackops for the Meta Ads service. Simplotel Payments records the service as INR 10,000 plus GST per month, a complimentary first month from 15 December 2026 to 15 January 2027, billing starting 15 January 2027, INR 10,000 received pre-GST against INR 10,000 required, and a fixed model with a 5% monthly-fee increase after each 12-month period. The ticket also records ledger/customer mapping and a documents folder.
+
+**Interpretation:** Together with proposal ticket #751725, this suggests a commercial agreement is followed or accompanied by an internal clearance and billing setup record. The precise order and mandatory dependencies are not established. The linked folder and internal systems were not inspected.
+
+**To investigate:** Blackops criteria and approver, whether payment is a prerequisite for onboarding or launch, who activates billing, how complimentary periods and annual increases are tracked, and whether clearance triggers a delivery ticket. See [Blackops clearance and billing activation](workflows/blackops-clearance-and-billing-activation.md).
+
 ## 5. Important open questions
 
 - What are the actual DM services and service/package variants delivered to customers?
